@@ -1,0 +1,11 @@
+project: savantenvs/MPD
+target: fuzz-song-filter
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-song-filter/testsuite
+
+cmds:
+  - cmd: /mayhem/FuzzSongFilter
+    libfuzzer: true
+    timeout: 5

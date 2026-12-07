@@ -1,0 +1,25 @@
+info_begin
+format: 2
+mpd_version: 0.26
+fs_charset: UTF-8
+tag: Artist
+tag: Title
+info_end
+song_begin: a.mp3
+Time: 12.5
+Artist: A
+Title: T
+Format: 44100:16:2
+mtime: 1700000000
+song_end
+directory: sub
+mtime: 0
+begin: sub
+song_begin: b.flac
+Range: 1000-2000
+Title: B
+song_end
+playlist_begin: p.m3u
+mtime: 1
+playlist_end
+end: sub

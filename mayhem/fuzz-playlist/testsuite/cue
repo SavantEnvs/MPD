@@ -1,0 +1,12 @@
+REM GENRE Rock
+PERFORMER "Artist"
+TITLE "Album"
+FILE "a.flac" WAVE
+  TRACK 01 AUDIO
+    TITLE "One"
+    INDEX 01 00:00:00
+  TRACK 02 AUDIO
+    TITLE "Two"
+    PERFORMER "Other"
+    INDEX 00 03:10:00
+    INDEX 01 03:12:30

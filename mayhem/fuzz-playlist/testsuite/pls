@@ -1,0 +1,7 @@
+[playlist]
+NumberOfEntries=2
+File1=http://example.com/a.mp3
+Title1=A
+Length1=60
+File2=b.ogg
+Version=2

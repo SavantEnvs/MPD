@@ -1,0 +1,11 @@
+project: savantenvs/MPD
+target: fuzz-icy-parser
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-icy-parser/testsuite
+
+cmds:
+  - cmd: /mayhem/FuzzIcyParser
+    libfuzzer: true
+    timeout: 5

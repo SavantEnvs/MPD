@@ -1,0 +1,11 @@
+project: savantenvs/MPD
+target: fuzz-archive
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-archive/testsuite
+
+cmds:
+  - cmd: /mayhem/FuzzArchive
+    libfuzzer: true
+    timeout: 5

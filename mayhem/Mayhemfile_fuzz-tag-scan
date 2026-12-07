@@ -1,0 +1,11 @@
+project: savantenvs/MPD
+target: fuzz-tag-scan
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-tag-scan/testsuite
+
+cmds:
+  - cmd: /mayhem/FuzzTagScan
+    libfuzzer: true
+    timeout: 5

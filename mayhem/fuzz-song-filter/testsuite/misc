@@ -1,0 +1,1 @@
+(!(base "music/a") AND (modified-since "2020-01-01T00:00:00Z") AND (AudioFormat =~ "44100:*:2"))
